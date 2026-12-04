@@ -85,5 +85,6 @@ https://www.flickr.com/services/feeds/photoset.gne?nsid=69163004@N00&set=7215771
 https://www.flickr.com/services/feeds/photoset.gne?nsid=69163004@N00&set=72157719137929800&lang=en-us&format=atom
 https://shtiggy.wordpress.com/feed/
 https://historyofresistance.org/feed/
+https://historyofresistance.org/tag/photo/feed/
 
 
