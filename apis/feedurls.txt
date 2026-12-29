@@ -96,6 +96,17 @@ https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=721777
 https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326621214&lang=en-us&format=atom
 https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326595936&lang=en-us&format=atom
 https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326598702&lang=en-us&format=atom
-
-
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326589883&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326589883&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326592304&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326565276&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326565256&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326565211&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326588398&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326590819&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326561855&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326569282&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326590634&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326590604&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326590554&lang=en-us&format=atom
 
