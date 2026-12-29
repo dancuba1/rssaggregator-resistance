@@ -91,4 +91,11 @@ https://archive.org/services/collection-rss.php?query=creator:Notts_Indymedia
 https://archive.org/services/collection-rss.php?query=creator:Ady_Cousins
 https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326620623&lang=en-us&format=atom
 https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326620493&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326593265&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326621274&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326621214&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326595936&lang=en-us&format=atom
+https://www.flickr.com/services/feeds/photoset.gne?nsid=202713130@N04&set=72177720326598702&lang=en-us&format=atom
+
+
 
